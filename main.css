@@ -272,5 +272,9 @@ line-height: 30px;
 .hero2{
     background-color: #c99b67;
 }
+.co{
+    position: relative;
+    margin: 100px 0;
+}
 
 
